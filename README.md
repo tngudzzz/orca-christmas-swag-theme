@@ -4,6 +4,12 @@
 
 A Christmas night theme for Orca with falling snow that piles up on the chat input.
 
+![배경 그림: 달 앞을 지나는 산타 썰매와 트리, 눈사람](assets/cover.webp)
+
+채팅 화면에서는 이렇게 은은하게 보입니다(예시로 그린 이미지).
+
+![입력창 위에 눈이 쌓인 채팅 화면 예시](assets/screenshot.webp)
+
 ## 사용
 
 1. `orca plugin install tngudzzz/orca-christmas-swag-theme`

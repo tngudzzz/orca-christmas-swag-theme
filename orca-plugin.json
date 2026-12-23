@@ -2,9 +2,20 @@
   "manifestVersion": 2,
   "id": "first-snow",
   "name": "orca-christmas-swag-theme",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "license": "MIT",
   "description": "A Christmas night theme: falling snow, twinkling lights and snow that piles up on the chat input. Set Background opacity to 0.8 or lower to see it.",
+  "cover": {
+    "path": "assets/cover.webp",
+    "alt": "크리스마스 밤 배경: 달 앞을 지나는 산타 썰매, 별이 켜진 트리, 눈사람, 눈싸움하는 아이들, 눈 쌓인 벤치"
+  },
+  "screenshots": [
+    {
+      "path": "assets/screenshot.webp",
+      "alt": "채팅 입력창 위에 눈이 쌓이고, 대화 뒤로 달과 트리와 눈사람이 은은하게 비치는 Orca 화면 예시",
+      "caption": "채팅 화면 예시(그린 이미지) · 배경은 실제처럼 은은하게 보입니다"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.254"
   },
