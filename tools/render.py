@@ -1,4 +1,4 @@
-"""First Snow 배경 영상 생성기. 필요: numpy, pillow, ffmpeg.
+"""orca-christmas-swag-theme 배경 영상 생성기. 필요: numpy, pillow, ffmpeg.
 미리보기: render.py frame <초> <out.png>   전체: render.py all (맥북용은 끝에 mac 추가)
 """
 import math, os, subprocess, sys, tempfile

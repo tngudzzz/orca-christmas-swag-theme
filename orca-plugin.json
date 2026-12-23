@@ -1,8 +1,9 @@
 {
   "manifestVersion": 2,
   "id": "first-snow",
-  "name": "First Snow · 첫눈",
-  "version": "0.3.1",
+  "name": "orca-christmas-swag-theme",
+  "version": "0.4.0",
+  "license": "MIT",
   "description": "A Christmas night theme: falling snow, twinkling lights and snow that piles up on the chat input. Set Background opacity to 0.8 or lower to see it.",
   "engines": {
     "orca": ">=1.4.254"
@@ -12,19 +13,19 @@
     "themes": [
       {
         "id": "first-snow-dark",
-        "title": "First Snow · 첫눈",
+        "title": "orca-christmas-swag-theme",
         "path": "themes/dark.json"
       },
       {
         "id": "first-snow-mac-dark",
-        "title": "First Snow · 첫눈 (맥북)",
+        "title": "orca-christmas-swag-theme (맥북)",
         "path": "themes/dark-mac.json"
       }
     ],
     "terminalThemes": [
       {
         "id": "first-snow-terminal",
-        "title": "First Snow · 첫눈",
+        "title": "orca-christmas-swag-theme",
         "path": "themes/terminal.json"
       }
     ]
