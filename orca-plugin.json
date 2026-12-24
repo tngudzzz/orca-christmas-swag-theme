@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
   "id": "christmas-swag-theme",
-  "name": "orca-christmas-swag-theme",
-  "version": "0.5.0",
+  "name": "christmas-swag-theme",
+  "version": "0.5.1",
   "license": "MIT",
   "description": "A Christmas night theme: falling snow, twinkling lights and snow that piles up on the chat input. Set Background opacity to 0.8 or lower to see it.",
   "cover": {
@@ -24,19 +24,19 @@
     "themes": [
       {
         "id": "first-snow-dark",
-        "title": "orca-christmas-swag-theme",
+        "title": "christmas-swag-theme",
         "path": "themes/dark.json"
       },
       {
         "id": "first-snow-mac-dark",
-        "title": "orca-christmas-swag-theme (맥북)",
+        "title": "christmas-swag-theme (맥북)",
         "path": "themes/dark-mac.json"
       }
     ],
     "terminalThemes": [
       {
         "id": "first-snow-terminal",
-        "title": "orca-christmas-swag-theme",
+        "title": "christmas-swag-theme",
         "path": "themes/terminal.json"
       }
     ]

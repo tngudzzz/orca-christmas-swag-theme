@@ -32,10 +32,10 @@ Orca 1.4.254 이상이 필요합니다.
 
    | 창 크기 | 다크 테마 |
    |---|---|
-   | 1920x1080 모니터 | `orca-christmas-swag-theme` |
-   | 1280x800 맥북 | `orca-christmas-swag-theme (맥북)` |
+   | 1920x1080 모니터 | `christmas-swag-theme` |
+   | 1280x800 맥북 | `christmas-swag-theme (맥북)` |
 
-3. 터미널 다크 테마는 `orca-christmas-swag-theme`으로 고릅니다.
+3. 터미널 다크 테마는 `christmas-swag-theme`으로 고릅니다.
 4. **배경 불투명도**를 `0.8` 이하로 낮춥니다. `1`이면 배경이 보이지 않습니다. `0.8`보다 더 낮추면 터미널의 배경만 더 선명해집니다.
 
 ## 알아둘 점
