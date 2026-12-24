@@ -4,7 +4,7 @@
 
 A dark Christmas night theme for Orca. Snow piles up on the chat input while Santa's sleigh crosses the moon.
 
-![움직이는 미리보기: 눈이 내리고 산타 썰매가 달 앞을 지나가는 크리스마스 마을](docs/preview.webp)
+![움직이는 미리보기: 눈이 내리고 산타 썰매가 달 앞을 지나가는 크리스마스 마을](https://raw.githubusercontent.com/tngudzzz/orca-christmas-swag-theme/media/preview.webp)
 
 ## 볼거리
 

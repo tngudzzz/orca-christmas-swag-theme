@@ -380,7 +380,7 @@ def main():
         with ProcessPoolExecutor(k) as ex: segs = list(ex.map(segment, [(n * i // k, n * (i + 1) // k, f'{tmp}/{i}.mp4') for i in range(k)]))
         open(f'{tmp}/l', 'w').write(''.join(f"file '{s}'\n" for s in segs))
         for ps in ('1', '2'):
-            subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{tmp}/l', *X264, '-preset', 'medium', '-b:v', '1500k', '-pass', ps, '-passlogfile', f'{tmp}/p', '-an', '-movflags', '+faststart', '-f', 'mp4', os.devnull if ps == '1' else f'{ASSETS}/{OUT}.mp4'], check=True)
+            subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{tmp}/l', *X264, '-preset', 'veryslow', '-tune', 'animation', '-b:v', '650k', '-pass', ps, '-passlogfile', f'{tmp}/p', '-an', '-movflags', '+faststart', '-f', 'mp4', os.devnull if ps == '1' else f'{ASSETS}/{OUT}.mp4'], check=True)
     if MAC:                                  # 맥북용 테마는 배경 파일만 다르므로 dark.json에서 만듭니다
         th = os.path.join(ASSETS, '..', 'themes'); d = open(f'{th}/dark.json', encoding='utf8').read()
         open(f'{th}/dark-mac.json', 'w', encoding='utf8').write(d.replace('assets/snow.', 'assets/snow-mac.'))
