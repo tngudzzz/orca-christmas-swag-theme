@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
-  "id": "first-snow",
+  "id": "christmas-swag-theme",
   "name": "orca-christmas-swag-theme",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "license": "MIT",
   "description": "A Christmas night theme: falling snow, twinkling lights and snow that piles up on the chat input. Set Background opacity to 0.8 or lower to see it.",
   "cover": {
